@@ -1,14 +1,22 @@
+## Kielet
+
+- Koodi kokonaan englanniksi
+- Dokumentaatio suomeksi
+
 ## Teknologiat
 
 - Frontendissä React Native
 - Backend node.js / javascript / Typescript
 - Tietokantana PSQL
 
-## Branching
+## Branching & Git -käytännöt
 
+- Commit-viestit englanniksi. Viestit käskymuodossa ja isolla alkukirjaimella.
+- Squashataan pienemmät commitit isommiksi kokonaisuuksiksi.
 - Jokaiselle featurelle oma branch
 - Pyritään pitämään branchit mahdollisimman lyhytaikaisina
 - Tarvittaessa branchit voi jakaa pienempiin osiin
+- Branchin nimeen sisällytetään branchin tyyppi (esim. UI, Fix)
 - Main branch aina toimiva
 
 ## Definition of Done
