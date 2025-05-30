@@ -1,35 +1,97 @@
-# Pakallinen kehitys
+# Paikallinen kehitys
 
 ## Projektin alustaminen
 
-- Kloonaa repositorio komennolla ```git clone git@github.com:amazing-race-condus/amazing-race-app.git```
+- Kloonaa repositorio komennolla:
 
-### Backendin alustaminen
+  ```
+  git clone git@github.com:amazing-race-condus/amazing-race-app.git
+  ```
 
-- Siirry backend hakemistoon ja alusta backend komennolla ```npm install```
+## Backendin alustaminen
 
-### Tietokannan alustaminen
+- Siirry `backend/`-hakemistoon:
 
-- Luo backendiin tiedosto .env
-- Lisää sinne muuttuja ```DATABASE_URL```, jonka arvoksi pistät oman psql-tietokannan
-- Alusta tietokanta ajamalla backendissä komento ```npx prisma generate```
+  ```
+  cd backend
+  ```
 
-### Fronendin alustaminen
+- Asenna riippuvuudet:
 
-- Siirry frontend hakemistoon ja alusta se komennolla ```npm install```
-- Luo frontendiin tiedosto .env
+  ```
+  npm install
+  ```
 
-### Ngrok asennus
+## Tietokannan alustaminen
 
-- Asenna koneelle ngrok esimerkiksi ubuntulla komennolla ```sudo snap install ngrok```
-- Luo ngrok käyttäjä osoitteessa https://ngrok.com/ 
-- Lisää laitteelle luodun käyttäjän ngrok autentikaatio token esimerkiksi ubuntulla komennolla ``` ngrok config add-authtoken TOKEN```, missä TOKEN löytyy osoitteesta https://dashboard.ngrok.com/get-started/your-authtoken 
+- Luo `backend/`-hakemistoon seuraavat tiedostot:
+  - `.env`
+  - `.env.dev`
+  - `.env.test`
 
-### Expo Go:n asennus
+- Lisää jokaiseen tiedostoon `DATABASE_URL`-muuttuja, joka osoittaa oikeaan tietokantaan (tuotantotietokanta, kehitystietokanta ja testitietokanta):
 
-- Asenna Expo Go-sovellus puhelimeen
+  ```
+  DATABASE_URL=postgresql://<käyttäjä>:<salasana>@<host>:<port>/<tietokanta>
+  ```
 
-### Sovelluksen käynistys
+- Generoi Prisma-skeema komennolla:
 
-- Käynistä sovellus ajamalla komento ```bash dev-run.sh``` juurihakemistossa
-- Käynistä sovellus Expo Go:n avulla skannaamalla terminaalissa olevan QR-koodin   
+  ```
+  npx prisma generate
+  ```
+
+## Frontendin alustaminen
+
+- Siirry `frontend/`-hakemistoon:
+
+  ```
+  cd frontend
+  ```
+
+- Asenna riippuvuudet:
+
+  ```
+  npm install
+  ```
+
+- Luo `.env`-tiedosto ja määritä seuraavat muuttujat:
+
+  ```
+  EXPO_PUBLIC_BACKEND_URL=http://<ngrok-url>
+  EXPO_PUBLIC_WEB_BACKEND_URL=http://localhost:3000/api
+  ```
+
+## Ngrokin asennus
+
+- Asenna ngrok (esimerkiksi Ubuntussa):
+
+  ```
+  sudo snap install ngrok
+  ```
+
+- Luo käyttäjä osoitteessa:  
+  https://ngrok.com/
+
+- Lisää autentikaatiotoken koneelle:
+
+  ```
+  ngrok config add-authtoken <TOKEN>
+  ```
+
+  Token löytyy osoitteesta:  
+  https://dashboard.ngrok.com/get-started/your-authtoken
+
+## Expo Go -sovellus
+
+- Asenna **Expo Go** -sovellus puhelimeesi (Android/iOS).
+
+## Sovelluksen käynnistys
+
+- Siirry projektin juurihakemistoon ja käynnistä sovellus komennolla:
+
+  ```
+  bash dev-run.sh
+  ```
+
+- Skannaa terminaalissa näkyvä QR-koodi **Expo Go** -sovelluksella puhelimessasi.
