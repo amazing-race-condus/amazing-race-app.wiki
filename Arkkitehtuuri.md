@@ -118,6 +118,7 @@ graph TD
 ### Tiedon kulku
 
 
+
 ```mermaid
 graph TD
     subgraph Frontend
@@ -142,7 +143,6 @@ graph TD
     C --> B
     D --> B
 ```
-
 
 ### Testaus
 
