@@ -1,19 +1,45 @@
 # Yleisimmät ongelmatilanteet
 
-Täälä on listattus yleisimmät ongelmat, jos ohjelma ei toimi
+Tässä on listattu yleisimmät ongelmat, joita voi esiintyä, jos ohjelma ei toimi odotetusti.
 
 ## Kirjastojen päivitys
 
-- Päivitä backendin ja frontendin kirjastot komennolla `npm install`
+- Varmista, että kaikki riippuvuudet on asennettu sekä frontendissä että backendissä komennolla:
 
-## Tietokanta skeema
+  ```
+  npm install
+  ```
 
-- Tarkista, että uusin tietokanta skeema on alustettu
-- Voit alustaa sen backendissä komenolla `npx prisma generate`
+## Tietokannan skeema
 
-## Eviroment-muuttujat
+- Tarkista, että käytössä on uusin tietokantamalli.
+- Voit generoida ja alustaa skeeman backendissä komennolla:
 
-- Tarkista, että frontend-hakemistossa `.env`-tiedostossa on määritelty muuttujat `EXPO_PUBLIC_BACKEND_URL` ja `EXPO_PUBLIC_WEB_BACKEND_URL`
+  ```
+  npx prisma generate
+  ```
 
-- Tarkista, että backend-hakemistossa tiedostoissa `.env`, `.env.dev` ja `.env.test` on määritelty muuttujat `DATABASE_URL`, jossa on kullkkin tiedostolle on määritelty joko testi-tietokanta, devaus-tietokanta tai käyttö-tietokanta
+## Ympäristömuuttujat
+
+### Frontend
+
+- Varmista, että frontendin juurihakemistossa sijaitsevassa `.env`-tiedostossa on määritelty seuraavat muuttujat:
+
+  ```
+  EXPO_PUBLIC_BACKEND_URL=
+  EXPO_PUBLIC_WEB_BACKEND_URL=
+  ```
+
+### Backend
+
+- Tarkista, että backendin hakemistossa on määritelty seuraavat ympäristömuuttujat tiedostoissa `.env`, `.env.dev` ja `.env.test`:
+
+  ```
+  DATABASE_URL=
+  ```
+
+- Jokaisessa tiedostossa `DATABASE_URL`-muuttujan tulee osoittaa oikeaan tietokantaan:
+  - `.env` → tuotantotietokanta
+  - `.env.dev` → kehitystietokanta
+  - `.env.test` → testitietokanta
 
