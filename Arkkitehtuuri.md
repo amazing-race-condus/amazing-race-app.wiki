@@ -65,19 +65,19 @@ graph TD
 ```mermaid
 graph TD
     subgraph Component
-        A[Get state from store]
+        A[Hakee tiedon store:sta]
     end
 
     subgraph Dispatch
-        B[Send data to reducer]
+        B[Lähettää tiedon reducerille]
     end
 
     subgraph Reducer
-        C[Update state]
+        C[Päivittää reduxin tilan]
     end
 
     subgraph Services
-        E[Send and recive data from server]
+        E[Lähettää ja vastaanottaa tietoa backend:istä]
     end
 
     subgraph Server
@@ -85,7 +85,7 @@ graph TD
     end
 
     subgraph Store
-        D[Store state]
+        D[Sälyttää reduxin tilan]
     end
 
     A --> B
@@ -121,19 +121,19 @@ graph TD
 ```mermaid
 graph TD
     subgraph Frontend
-        A[Client side]
+        A[Käyttäjä puoli]
     end
 
     subgraph Controllers
-        B[Recieves data from client side, updates database and send response to client]
+        B[Vastaanottaa tietoa käyttäjältä, päivittää tietokannan ja vastaa käyttäjälle]
     end
 
     subgraph Database
-        C[PostgreSQL database]
+        C[PostgreSQL tietokanta]
     end
 
     subgraph Middleware
-        D[Handle errors and exeptions]
+        D[Virheitten käsittely]
     end
 
 
