@@ -103,4 +103,5 @@
 npm run migrate:dev
 npm run migrate:test
 npx prisma migrate dev
+npx prisma generate
 ```
