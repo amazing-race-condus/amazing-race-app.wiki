@@ -95,3 +95,12 @@
   ```
 
 - Skannaa terminaalissa näkyvä QR-koodi **Expo Go** -sovelluksella puhelimessasi.
+
+## Muutokset tietokantaskeemaan
+
+- Kun tietokantaskeemaan tehdään muutoksia, pitää tietokannan migraatio suorittaa backend kansiossa seuraavilla komennoilla:
+```
+npm run migrate:dev
+npm run migrate:test
+npx prisma migrate dev
+```
