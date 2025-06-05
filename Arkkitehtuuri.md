@@ -9,7 +9,7 @@ graph TD
     end
 
     subgraph Frontend
-        B[Expo Go + React Native App]
+        B[Expo + React Native App]
     end
 
     subgraph Redux
@@ -36,7 +36,7 @@ graph TD
 
 ### Teknologiat
 
-- Expo Go  
+- Expo
 - React Native  
 - TypeScript  
 - Redux Toolkit  
