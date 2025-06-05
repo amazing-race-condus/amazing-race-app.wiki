@@ -25,9 +25,9 @@ graph TD
     end
 
     A <--> B
-    B -- useDispatch / useSelector --> C
-    C -- API (GET, POST, PUT, DELETE) --> D
-    D -- SQL Queries --> E
+    B -- useDispatch / useSelector <--> C
+    C -- API (GET, POST, PUT, DELETE) <--> D
+    D -- SQL Queries <--> E
 ```
 
 ---
