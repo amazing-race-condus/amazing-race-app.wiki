@@ -44,13 +44,13 @@ graph TD
 
 ### Kansiot
 
-- `components/` – Uudelleenkäytettävät React Native -komponentit  
+- `components/` – React Native -komponentit
+   - `__tests__/` – Yksikkötestit  
 - `reducers/` – Redux-slicet ja tilanmuutokset  
 - `services/` – API-kutsut backendille  
 - `store/` – Reduxin store-konfiguraatio  
 - `styles/` – Tyylitiedostot  
-- `utils/` – Apufunktiot  
-- `__tests__/` – Yksikkötestit  
+- `utils/` – Apufunktiot    
 - `assets/` – Kuvakkeet, kuvat ja muut resurssit  
 - `app/` – Sovelluksen juurikomponentit ja navigaatio  
 
