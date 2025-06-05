@@ -40,7 +40,6 @@ graph TD
 - React Native  
 - TypeScript  
 - Redux Toolkit  
-- Axios  
 
 ### Kansiot
 
