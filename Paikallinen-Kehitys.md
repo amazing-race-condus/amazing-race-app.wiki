@@ -40,6 +40,25 @@
   ```
   npx prisma generate
   ```
+## Tietokannan resetointi
+
+- Siirry backend -kansioon
+  
+  ```
+  cd backend
+  ```
+
+- Resetoi tietokanta
+
+  ```
+  npm run reset:dev
+  ```
+
+- Lisää tietokantaan rastit, ryhmät ja etäisyydet
+
+  ```
+  npm run seed:dev
+  ```
 
 ## Frontendin alustaminen
 
