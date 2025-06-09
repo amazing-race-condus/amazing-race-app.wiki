@@ -93,8 +93,7 @@ graph TD
 
 ### Testaus
 
-- Komponentti- ja integraatiotestaukseen käytetään React Native Testing Librarya ja Jest-testirunkoa. Testit on sijoitettu samaan hakemistoon testattavien tiedostojen kanssa.
-
+- Sovelluksen komponentti- ja integraatiotestauksessa käytetään React Native Testing Librarya yhdessä Jest-testirungon kanssa. Testit sijoitetaan samaan hakemistoon kuin testattavat komponentit tai moduulit, mikä helpottaa testien ylläpitoa ja parantaa koodin luettavuutta. Tilanhallinnan mokkaukseen hyödynnetään @reduxjs/toolkit-kirjaston storea, jonka avulla voidaan simuloida sovelluksen tilaa ilman oikeaa backend-yhteyttä. Testit kattavat sekä yksittäisten komponenttien toiminnallisuuden että laajempia käyttäjäpolkuja integraatiotestien muodossa.
 ---
 
 ## Backend
@@ -136,7 +135,7 @@ graph TD
         C[PostgreSQL]
     end
 
-    A --> B
+    A <--> B
     B --> D
     B --> C
     C --> B
