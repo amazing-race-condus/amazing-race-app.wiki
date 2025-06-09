@@ -38,20 +38,20 @@ graph TD
 
 - Expo
 - React Native  
-- TypeScript  
+- TypeScript
 - Redux Toolkit  
 
-### Kansiot
-
-- `components/` – React Native -komponentit
-   - `__tests__/` – Yksikkötestit  
-- `reducers/` – Redux-slicet ja tilanmuutokset  
-- `services/` – API-kutsut backendille  
-- `store/` – Reduxin store-konfiguraatio  
-- `styles/` – Tyylitiedostot  
-- `utils/` – Apufunktiot    
-- `assets/` – Kuvakkeet, kuvat ja muut resurssit  
-- `app/` – Sovelluksen juurikomponentit ja navigaatio  
+### Hakemistot
+- `assets/` – Kuvat ja videot
+- `src` – Sovelluksen juurikansio, sisältää päälogiikan ja käynnistystiedoston
+  - `components/` – React Native -komponentit
+  - `reducers/` – Redux-slicet ja tilanmuutokset  
+  - `services/` – API-kutsut backendille  
+  - `store/` – Reduxin store-konfiguraatio  
+  - `styles/` – Tyylitiedostot  
+  - `utils/` – Apufunktiot    
+  - `assets/` – Kuvakkeet, kuvat ja muut resurssit  
+  - `app/` – Sovelluksen juurikomponentit ja navigaatio 
 
 ### Tiedon kulku ja tilanhallinta
 
@@ -93,7 +93,7 @@ graph TD
 
 ### Testaus
 
-- Komponentti- ja integraatiotestaukseen käytetään React Native Testing Librarya ja Jest-testirunkoa.
+- Komponentti- ja integraatiotestaukseen käytetään React Native Testing Librarya ja Jest-testirunkoa. Testit on sijoitettu samaan hakemistoon testattavien tiedostojen kanssa.
 
 ---
 
@@ -103,20 +103,20 @@ graph TD
 
 - Node.js  
 - Express  
-- Prisma ORM  
-- Supertest  
+- Prisma ORM
+- TypeScript
 
 ### Kansiot
 
-- `src/` – Sovelluksen juurikansio, sisältää päälogiikan ja käynnistystiedoston  
-- `prisma/` – Tietokannan skeemat, migraatiot ja Prisma-konfiguraatio  
-- `controllers/` – HTTP-reittien käsittelijät, jotka vastaavat pyyntöihin ja päivittävät tietokantaa  
-- `utils/` – Apufunktiot kuten virheenkäsittely, loggerit ja token-generaattorit  
-- `tests/` – Yksikkö- ja integraatiotestit  
+- `src/` – Sovelluksen juurikansio, sisältää päälogiikan ja käynnistystiedoston
+   - `controllers/` – Sovelluksen logiikka: käsittelee liiketoimintasäännöt, hakee ja päivittää tietoa tietokannassa
+   - `routes/` –  HTTP-reittien määrittely ja pyyntöjen ohjaus oikeille controllereille
+   - `utils/` – Apufunktiot kuten virheenkäsittely ja syötteen validointi
+   - `services/` - Monimutkaisemmat apufunktiot ja liiketoimintalogiikka, kuten algoritmit
+- `prisma/` – Tietokannan skeemat, migraatiot ja Prisma-konfiguraatio
+- `tests/` – Yksikkö- ja integraatiotestit
 
 ### Tiedon kulku
-
-
 
 ```mermaid
 graph TD
@@ -146,4 +146,5 @@ graph TD
 ### Testaus
 
 - Backendin yksikkö- ja integraatiotestaukseen käytetään Supertest-kirjastoa yhdessä Jestin kanssa.
+- Testit on sijoitettu erilliseen hakemistoon backendin juuressa.
 - Testit kattavat reitit, virheenkäsittelyn ja tietokantaintegraation.
