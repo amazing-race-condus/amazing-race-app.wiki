@@ -93,7 +93,11 @@ graph TD
 
 ### Testaus
 
-- Sovelluksen komponentti- ja integraatiotestauksessa käytetään React Native Testing Librarya yhdessä Jest-testirungon kanssa. Testit sijoitetaan samaan hakemistoon kuin testattavat komponentit tai moduulit, mikä helpottaa testien ylläpitoa ja parantaa koodin luettavuutta. Tilanhallinnan mokkaukseen hyödynnetään @reduxjs/toolkit-kirjaston storea, jonka avulla voidaan simuloida sovelluksen tilaa ilman oikeaa backend-yhteyttä. Testit kattavat sekä yksittäisten komponenttien toiminnallisuuden että laajempia käyttäjäpolkuja integraatiotestien muodossa.
+Sovelluksessa käytetään React Native Testing Librarya komponentti- ja integraatiotestaukseen sekä Jest-testirunkoa testien suorittamiseen.
+
+* Testit sijoitetaan samaan hakemistoon kuin testattavat komponentit tai moduulit, jolloin testit pysyvät lähellä niiden kohteita ja ylläpito on helpompaa.
+* Tilanhallinnan mokkaukseen hyödynnetään @reduxjs/toolkit-kirjaston storea, joka mahdollistaa testien ajamisen ilman oikeaa backend-yhteyttä tai tuotantotilaa.
+* Testit kattavat sekä yksittäisten komponenttien toiminnan että laajempia käyttäjäpolkuja integraatiotestien muodossa.
 ---
 
 ## Backend
@@ -144,6 +148,6 @@ graph TD
 
 ### Testaus
 
-- Backendin yksikkö- ja integraatiotestaukseen käytetään Supertest-kirjastoa yhdessä Jestin kanssa.
-- Testit on sijoitettu erilliseen hakemistoon backendin juuressa.
-- Testit kattavat reitit, virheenkäsittelyn ja tietokantaintegraation.
+Backendin yksikkö- ja integraatiotestauksessa käytetään Supertest-kirjasto testaamiseen yhdessä Jest-testirungon kanssa. 
+* Testit on sijoitettu erilliseen tests/-hakemistoon backendin juuressa, mikä pitää testikoodin erillään tuotantokoodista ja selkeyttää projektin rakennetta. 
+* Testit kattavat keskeiset osa-alueet, kuten reitit, virheenkäsittelyn ja tietokantaintegraation, varmistaen sovelluksen vakauden ja luotettavuuden eri tilanteissa.
