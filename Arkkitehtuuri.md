@@ -37,8 +37,7 @@ graph TD
 ### Teknologiat
 
 - Expo
-- React Native  
-- TypeScript
+- React Native
 - Redux Toolkit  
 
 ### Hakemistot
