@@ -106,7 +106,6 @@ Sovelluksessa käytetään React Native Testing Librarya komponentti- ja integra
 - Node.js  
 - Express  
 - Prisma ORM
-- TypeScript
 
 ### Kansiot
 
