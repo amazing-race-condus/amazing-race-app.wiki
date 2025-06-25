@@ -27,6 +27,8 @@ Tässä on listattu yleisimmät ongelmat, joita voi esiintyä, jos ohjelma ei to
 
   ```
   EXPO_PUBLIC_BACKEND_URL=
+  ```
+  ```
   EXPO_PUBLIC_WEB_BACKEND_URL=
   ```
 
