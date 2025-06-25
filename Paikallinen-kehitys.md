@@ -129,9 +129,11 @@ npx prisma generate
 
 ## Testaus
 
+Anna seuraavat komennot `frontend/`- tai `backend/`-hakemistossa.
+
 ### Testit
 
-- Suorita testit `frontend/`- tai `backend/`-hakemistossa:
+- Suorita testit:
 
 ```
 npm test
@@ -139,15 +141,15 @@ npm test
 
 ### Testikattavuus
 
-- Generoi kattavuusraportti `backend/`-hakemistossa:
+- Generoi kattavuusraportti:
 ```
 npm test -- --coverage
 ```
-- Avaa tiedostossa `backend/coverage/lcov-report/index.html` oleva raportti selaimessa.
+- Avaa selaimessa raportti, joka on hakemistossa `frontend/coverage/lcov-report/index.html` tai `backend/coverage/lcov-report/index.html`.
 
 ### Koodin tyylitarkastus
 
-- Suorita koodin tyylitarkastus `frontend/`- tai `backend/`-hakemistossa:
+- Suorita koodin tyylitarkastus:
 ```
 npm run lint
 ```
