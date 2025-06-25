@@ -124,3 +124,28 @@ npm run migrate:test
 npx prisma migrate dev
 npx prisma generate
 ```
+
+## Testaus
+
+### Testit
+
+- Suorita testit `frontend/`- tai `backend/`-hakemistossa:
+
+```
+npm test
+```
+
+### Testikattavuus
+
+- Generoi kattavuusraportti `backend/`-hakemistossa:
+```
+npm test -- --coverage
+```
+- Avaa tiedostossa `backend/coverage/lcov-report/index.html` oleva raportti selaimessa.
+
+### Koodin tyylitarkastus
+
+- Suorita koodin tyylitarkastus `frontend/`- tai `backend/`-hakemistossa:
+```
+npm run lint
+```
