@@ -25,9 +25,9 @@
 ## Tietokannan alustaminen
 
 - Luo `backend/`-hakemistoon seuraavat tiedostot:
-  - `.env`
-  - `.env.dev`
-  - `.env.test`
+  - `.env`
+  - `.env.dev`
+  - `.env.test`
 
 - Lisää jokaiseen tiedostoon `DATABASE_URL`-muuttuja, joka osoittaa oikeaan tietokantaan (tuotantotietokanta, kehitystietokanta ja testitietokanta):
 
@@ -78,6 +78,8 @@
 
   ```
   EXPO_PUBLIC_BACKEND_URL=http://<ngrok-url>
+  ```
+  ```
   EXPO_PUBLIC_WEB_BACKEND_URL=http://localhost:3000/api
   ```
 
