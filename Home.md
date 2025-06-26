@@ -7,7 +7,7 @@
 
 - Frontendissä React Native
 - Backend node.js / javascript / Typescript
-- Tietokantana PSQL
+- Tietokantana PostgreSQL
 
 ## Branching & Git -käytännöt
 
