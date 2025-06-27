@@ -76,13 +76,13 @@
 
 - Luo `.env`-tiedosto ja määritä seuraavat muuttujat:
 
-  ```
+  ```
   EXPO_PUBLIC_BACKEND_URL=http://<ngrok-url>
-  ```
+  ```
 
-  ```
+  ```
   EXPO_PUBLIC_WEB_BACKEND_URL=http://localhost:3000/api
-  ```
+  ```
 
   ```
   EXPO_PUBLIC_SOCKET_URL_WEB=http://localhost:3000
