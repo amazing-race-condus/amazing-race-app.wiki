@@ -28,6 +28,7 @@ graph TD
     B -- useDispatch / useSelector <--> C
     C -- API (GET, POST, PUT, DELETE) <--> D
     D -- SQL Queries <--> E
+    D -- WebSockets / socket.io <--> C
 ```
 
 ---
@@ -39,6 +40,7 @@ graph TD
 - Expo
 - React Native
 - Redux Toolkit  
+- Socket.io
 
 ### Hakemistot
 - `assets/` – Kuvat ja videot
@@ -49,6 +51,7 @@ graph TD
   - `store/` – Reduxin store-konfiguraatio  
   - `styles/` – Tyylitiedostot  
   - `utils/` – Apufunktiot
+  - `websocket/` – Websocket liittyvät funktiot ja konfiguraatiot
   - `app/` – Sovelluksen juurikomponentit ja navigaatio 
 
 ### Tiedon kulku ja tilanhallinta
@@ -105,6 +108,7 @@ Sovelluksessa käytetään React Native Testing Librarya komponentti- ja integra
 - Node.js  
 - Express  
 - Prisma ORM
+- Socket.io
 
 ### Kansiot
 
