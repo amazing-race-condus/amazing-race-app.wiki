@@ -42,7 +42,7 @@
   ```
 ## Tietokannan resetointi
 
-- Siirry backend -kansioon
+- Siirry backend-kansioon
   
   ```
   cd backend
@@ -128,11 +128,11 @@
 ```
 ngrok http 3000
 ```
-2. Backend kansiossa
+2. Backend-kansiossa
 ```
 npm run dev
 ```
-3. Frontend kansiossa
+3. Frontend-kansiossa
 ```
 npx expo start --tunnel
 ```
@@ -140,7 +140,7 @@ npx expo start --tunnel
 
 ## Muutokset tietokantaskeemaan
 
-- Kun tietokantaskeemaan tehdään muutoksia, pitää tietokannan migraatio suorittaa backend kansiossa seuraavilla komennoilla:
+- Kun tietokantaskeemaan tehdään muutoksia, pitää tietokannan migraatio suorittaa backend-kansiossa seuraavilla komennoilla:
 ```
 npm run migrate:dev
 npm run migrate:test
