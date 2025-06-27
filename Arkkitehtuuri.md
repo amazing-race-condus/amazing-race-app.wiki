@@ -48,8 +48,7 @@ graph TD
   - `services/` – API-kutsut backendille  
   - `store/` – Reduxin store-konfiguraatio  
   - `styles/` – Tyylitiedostot  
-  - `utils/` – Apufunktiot    
-  - `assets/` – Kuvakkeet, kuvat ja muut resurssit  
+  - `utils/` – Apufunktiot
   - `app/` – Sovelluksen juurikomponentit ja navigaatio 
 
 ### Tiedon kulku ja tilanhallinta
