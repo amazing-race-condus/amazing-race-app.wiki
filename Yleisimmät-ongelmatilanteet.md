@@ -41,7 +41,7 @@ Tässä on listattu yleisimmät ongelmat, joita voi esiintyä, jos ohjelma ei to
   ```
 
 - Jokaisessa tiedostossa `DATABASE_URL`-muuttujan tulee osoittaa oikeaan tietokantaan:
-  - `.env` → tuotantotietokanta
-  - `.env.dev` → kehitystietokanta
-  - `.env.test` → testitietokanta
+  - `.env` → tuotantotietokanta
+  - `.env.dev` → kehitystietokanta
+  - `.env.test` → testitietokanta
 
