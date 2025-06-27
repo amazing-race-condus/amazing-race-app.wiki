@@ -152,6 +152,9 @@ npx prisma migrate dev
 npx prisma generate
 ```
 
+## Vaihtoehtoinen käynnistystapa
+Kehityksen voi myös vaihtoehtoisesti saada toimimaan kun tietokoneen ja puhelimen langallisesti ja varmistaa, että ne ovat samassa verkossa. Android-puhelimella täytyy asetuksista laitaa päällee "USB-debugging"-asetus ja tietokoneelle täytyy asentaa Googlen ADB (android debug bridge). Näin sovelluksen voi saada toimimaan ilman ngrok. Nyt frontendin .env voi vaihtaa localhost ja <ngrok> kohdat expon antamalla `ext://` alkuisella ip-osoitteella, mutta ilman `ext://` kohtaa.
+
 ## Testaus
 
 Anna seuraavat komennot `frontend/`- tai `backend/`-hakemistossa.
