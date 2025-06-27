@@ -31,3 +31,6 @@ Sovelluksen backendistä löytää prisma-hakemiston alta kaikki tietokantaan te
 
 # Android build
 Android buildit tehdään Expon EAS palvelun avulla paikallisesti omalla koneella Buildeihin tarvitsee Expon käyttäjätilin ja EAS-cli työkalun. Expo tarjoaa myös pilvipalvelun jossa voi tehdä Android buildeja, mutta ilmainen versio on varsin rajoitettu. Lokaalisti buildin voi ajaa komennolla: `eas build --platform android --local`. Lisää tietoa buildaamisesta lokaalisti löytää [Expon dokumentaatiosta](https://docs.expo.dev/build-reference/local-builds/).
+
+### sovelluksen julkaisu?
+sovellusta ei ole julkaistu Applen tai Googlen virallisiin sovelluskauppoihin, sillä molemmat ovat maksullisia.
