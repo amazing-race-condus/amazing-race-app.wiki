@@ -123,7 +123,19 @@
   ```
   bash dev-run.sh
   ```
-
+- Sovelluksen voi myös käynnistää manuaalisesti ajamalla seuraavat komennot:
+1. 
+```
+ngrok http 3000
+```
+2. Backend kansiossa
+```
+npm run dev
+```
+3. Frontend kansiossa
+```
+npx expo start --tunnel
+```
 - Skannaa terminaalissa näkyvä QR-koodi **Expo Go** -sovelluksella puhelimessasi.
 
 ## Muutokset tietokantaskeemaan
