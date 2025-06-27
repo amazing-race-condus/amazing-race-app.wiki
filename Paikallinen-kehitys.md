@@ -29,10 +29,14 @@
   - `.env.dev`
   - `.env.test`
 
-- Lisää jokaiseen tiedostoon `DATABASE_URL`-muuttuja, joka osoittaa oikeaan tietokantaan (tuotantotietokanta, kehitystietokanta ja testitietokanta):
+- Lisää jokaiseen .env-tiedostoon oikeat muuttujat ja salaisuudet. Huomaa, että tietokannat kannattaa olla erit (tuotantotietokanta, kehitystietokanta ja testitietokanta):
 
   ```
   DATABASE_URL=postgresql://<käyttäjä>:<salasana>@<host>:<port>/<tietokanta>
+  SECRET=<salainen JWT-token.>
+  EMAIL=<palautus sähköposti>
+  EMAILPW=<palautus sähköpostin salasana / kirjautumis-token>
+  FROTNEND_URL=<URL, missä frontend on käynnissä. (käytetään resetpassword toiminnossa)>
   ```
 
 - Generoi Prisma-skeema komennolla:
